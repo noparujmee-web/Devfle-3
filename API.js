@@ -5,8 +5,8 @@ const app = express();
 app.use(cors());
  
 const myProfile = {
-    nickname: "Mcqueen",
-    age: 42
+    nickname: "RUJ",
+    age: 17
 };
  
 app.get("/profile", (req, res) => {
